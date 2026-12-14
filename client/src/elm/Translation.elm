@@ -950,7 +950,7 @@ tr lang trans =
                     }
 
                 TimelineTemplate ->
-                    { en = "Timeline 2026"
+                    { en = "Timeline 2027"
                     , zh_hans = "%zh_hans:TimelineTemplate%"
                     , zh_hant = "%zh_hant:TimelineTemplate%"
                     , es = "%es:TimelineTemplate%"

@@ -72,7 +72,7 @@ msgid "Import from Workflowy or other outliners."
 msgstr ""
 
 #: Elm:TimelineTemplate
-msgid "Timeline 2026"
+msgid "Timeline 2027"
 msgstr ""
 
 #: Elm:TimelineTemplateDesc

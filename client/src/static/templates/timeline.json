@@ -1,174 +1,141 @@
 [
   {
-    "content": "# 2026",
+    "content": "# 2027",
     "children": [
       {
-        "content": "# Q1, 2026",
+        "content": "# Q1, 2027",
         "children": [
           {
             "content": "## January",
             "children": [
               {
-                "content": "### Week 1\nDec 29 - Jan 4",
+                "content": "### Week 1\nJan 4 - Jan 10",
                 "children": [
                   {
-                    "content": "#### Monday\n2025-12-29",
+                    "content": "#### Monday\n2027-01-04",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2025-12-30",
+                    "content": "#### Tuesday\n2027-01-05",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2025-12-31",
+                    "content": "#### Wednesday\n2027-01-06",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-01-01",
+                    "content": "#### Thursday\n2027-01-07",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-01-02",
+                    "content": "#### Friday\n2027-01-08",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-01-03",
+                    "content": "#### Saturday\n2027-01-09",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-01-04",
+                    "content": "#### Sunday\n2027-01-10",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 2\nJan 5 - Jan 11",
+                "content": "### Week 2\nJan 11 - Jan 17",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-01-05",
+                    "content": "#### Monday\n2027-01-11",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-01-06",
+                    "content": "#### Tuesday\n2027-01-12",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-01-07",
+                    "content": "#### Wednesday\n2027-01-13",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-01-08",
+                    "content": "#### Thursday\n2027-01-14",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-01-09",
+                    "content": "#### Friday\n2027-01-15",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-01-10",
+                    "content": "#### Saturday\n2027-01-16",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-01-11",
+                    "content": "#### Sunday\n2027-01-17",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 3\nJan 12 - Jan 18",
+                "content": "### Week 3\nJan 18 - Jan 24",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-01-12",
+                    "content": "#### Monday\n2027-01-18",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-01-13",
+                    "content": "#### Tuesday\n2027-01-19",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-01-14",
+                    "content": "#### Wednesday\n2027-01-20",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-01-15",
+                    "content": "#### Thursday\n2027-01-21",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-01-16",
+                    "content": "#### Friday\n2027-01-22",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-01-17",
+                    "content": "#### Saturday\n2027-01-23",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-01-18",
+                    "content": "#### Sunday\n2027-01-24",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 4\nJan 19 - Jan 25",
+                "content": "### Week 4\nJan 25 - Jan 31",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-01-19",
+                    "content": "#### Monday\n2027-01-25",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-01-20",
+                    "content": "#### Tuesday\n2027-01-26",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-01-21",
+                    "content": "#### Wednesday\n2027-01-27",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-01-22",
+                    "content": "#### Thursday\n2027-01-28",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-01-23",
+                    "content": "#### Friday\n2027-01-29",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-01-24",
+                    "content": "#### Saturday\n2027-01-30",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-01-25",
-                    "children": []
-                  }
-                ]
-              },
-              {
-                "content": "### Week 5\nJan 26 - Feb 1",
-                "children": [
-                  {
-                    "content": "#### Monday\n2026-01-26",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Tuesday\n2026-01-27",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Wednesday\n2026-01-28",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Thursday\n2026-01-29",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Friday\n2026-01-30",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Saturday\n2026-01-31",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Sunday\n2026-02-01",
+                    "content": "#### Sunday\n2027-01-31",
                     "children": []
                   }
                 ]
@@ -179,133 +146,133 @@
             "content": "## February",
             "children": [
               {
-                "content": "### Week 6\nFeb 2 - Feb 8",
+                "content": "### Week 5\nFeb 1 - Feb 7",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-02-02",
+                    "content": "#### Monday\n2027-02-01",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-02-03",
+                    "content": "#### Tuesday\n2027-02-02",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-02-04",
+                    "content": "#### Wednesday\n2027-02-03",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-02-05",
+                    "content": "#### Thursday\n2027-02-04",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-02-06",
+                    "content": "#### Friday\n2027-02-05",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-02-07",
+                    "content": "#### Saturday\n2027-02-06",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-02-08",
+                    "content": "#### Sunday\n2027-02-07",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 7\nFeb 9 - Feb 15",
+                "content": "### Week 6\nFeb 8 - Feb 14",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-02-09",
+                    "content": "#### Monday\n2027-02-08",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-02-10",
+                    "content": "#### Tuesday\n2027-02-09",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-02-11",
+                    "content": "#### Wednesday\n2027-02-10",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-02-12",
+                    "content": "#### Thursday\n2027-02-11",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-02-13",
+                    "content": "#### Friday\n2027-02-12",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-02-14",
+                    "content": "#### Saturday\n2027-02-13",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-02-15",
+                    "content": "#### Sunday\n2027-02-14",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 8\nFeb 16 - Feb 22",
+                "content": "### Week 7\nFeb 15 - Feb 21",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-02-16",
+                    "content": "#### Monday\n2027-02-15",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-02-17",
+                    "content": "#### Tuesday\n2027-02-16",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-02-18",
+                    "content": "#### Wednesday\n2027-02-17",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-02-19",
+                    "content": "#### Thursday\n2027-02-18",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-02-20",
+                    "content": "#### Friday\n2027-02-19",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-02-21",
+                    "content": "#### Saturday\n2027-02-20",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-02-22",
+                    "content": "#### Sunday\n2027-02-21",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 9\nFeb 23 - Mar 1",
+                "content": "### Week 8\nFeb 22 - Feb 28",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-02-23",
+                    "content": "#### Monday\n2027-02-22",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-02-24",
+                    "content": "#### Tuesday\n2027-02-23",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-02-25",
+                    "content": "#### Wednesday\n2027-02-24",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-02-26",
+                    "content": "#### Thursday\n2027-02-25",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-02-27",
+                    "content": "#### Friday\n2027-02-26",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-02-28",
+                    "content": "#### Saturday\n2027-02-27",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-03-01",
+                    "content": "#### Sunday\n2027-02-28",
                     "children": []
                   }
                 ]
@@ -316,133 +283,133 @@
             "content": "## March",
             "children": [
               {
-                "content": "### Week 10\nMar 2 - Mar 8",
+                "content": "### Week 9\nMar 1 - Mar 7",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-03-02",
+                    "content": "#### Monday\n2027-03-01",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-03-03",
+                    "content": "#### Tuesday\n2027-03-02",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-03-04",
+                    "content": "#### Wednesday\n2027-03-03",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-03-05",
+                    "content": "#### Thursday\n2027-03-04",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-03-06",
+                    "content": "#### Friday\n2027-03-05",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-03-07",
+                    "content": "#### Saturday\n2027-03-06",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-03-08",
+                    "content": "#### Sunday\n2027-03-07",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 11\nMar 9 - Mar 15",
+                "content": "### Week 10\nMar 8 - Mar 14",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-03-09",
+                    "content": "#### Monday\n2027-03-08",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-03-10",
+                    "content": "#### Tuesday\n2027-03-09",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-03-11",
+                    "content": "#### Wednesday\n2027-03-10",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-03-12",
+                    "content": "#### Thursday\n2027-03-11",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-03-13",
+                    "content": "#### Friday\n2027-03-12",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-03-14",
+                    "content": "#### Saturday\n2027-03-13",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-03-15",
+                    "content": "#### Sunday\n2027-03-14",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 12\nMar 16 - Mar 22",
+                "content": "### Week 11\nMar 15 - Mar 21",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-03-16",
+                    "content": "#### Monday\n2027-03-15",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-03-17",
+                    "content": "#### Tuesday\n2027-03-16",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-03-18",
+                    "content": "#### Wednesday\n2027-03-17",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-03-19",
+                    "content": "#### Thursday\n2027-03-18",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-03-20",
+                    "content": "#### Friday\n2027-03-19",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-03-21",
+                    "content": "#### Saturday\n2027-03-20",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-03-22",
+                    "content": "#### Sunday\n2027-03-21",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 13\nMar 23 - Mar 29",
+                "content": "### Week 12\nMar 22 - Mar 28",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-03-23",
+                    "content": "#### Monday\n2027-03-22",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-03-24",
+                    "content": "#### Tuesday\n2027-03-23",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-03-25",
+                    "content": "#### Wednesday\n2027-03-24",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-03-26",
+                    "content": "#### Thursday\n2027-03-25",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-03-27",
+                    "content": "#### Friday\n2027-03-26",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-03-28",
+                    "content": "#### Saturday\n2027-03-27",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-03-29",
+                    "content": "#### Sunday\n2027-03-28",
                     "children": []
                   }
                 ]
@@ -452,172 +419,172 @@
         ]
       },
       {
-        "content": "# Q2, 2026",
+        "content": "# Q2, 2027",
         "children": [
           {
             "content": "## April",
             "children": [
               {
-                "content": "### Week 14\nMar 30 - Apr 5",
+                "content": "### Week 13\nMar 29 - Apr 4",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-03-30",
+                    "content": "#### Monday\n2027-03-29",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-03-31",
+                    "content": "#### Tuesday\n2027-03-30",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-04-01",
+                    "content": "#### Wednesday\n2027-03-31",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-04-02",
+                    "content": "#### Thursday\n2027-04-01",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-04-03",
+                    "content": "#### Friday\n2027-04-02",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-04-04",
+                    "content": "#### Saturday\n2027-04-03",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-04-05",
+                    "content": "#### Sunday\n2027-04-04",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 15\nApr 6 - Apr 12",
+                "content": "### Week 14\nApr 5 - Apr 11",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-04-06",
+                    "content": "#### Monday\n2027-04-05",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-04-07",
+                    "content": "#### Tuesday\n2027-04-06",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-04-08",
+                    "content": "#### Wednesday\n2027-04-07",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-04-09",
+                    "content": "#### Thursday\n2027-04-08",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-04-10",
+                    "content": "#### Friday\n2027-04-09",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-04-11",
+                    "content": "#### Saturday\n2027-04-10",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-04-12",
+                    "content": "#### Sunday\n2027-04-11",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 16\nApr 13 - Apr 19",
+                "content": "### Week 15\nApr 12 - Apr 18",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-04-13",
+                    "content": "#### Monday\n2027-04-12",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-04-14",
+                    "content": "#### Tuesday\n2027-04-13",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-04-15",
+                    "content": "#### Wednesday\n2027-04-14",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-04-16",
+                    "content": "#### Thursday\n2027-04-15",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-04-17",
+                    "content": "#### Friday\n2027-04-16",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-04-18",
+                    "content": "#### Saturday\n2027-04-17",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-04-19",
+                    "content": "#### Sunday\n2027-04-18",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 17\nApr 20 - Apr 26",
+                "content": "### Week 16\nApr 19 - Apr 25",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-04-20",
+                    "content": "#### Monday\n2027-04-19",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-04-21",
+                    "content": "#### Tuesday\n2027-04-20",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-04-22",
+                    "content": "#### Wednesday\n2027-04-21",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-04-23",
+                    "content": "#### Thursday\n2027-04-22",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-04-24",
+                    "content": "#### Friday\n2027-04-23",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-04-25",
+                    "content": "#### Saturday\n2027-04-24",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-04-26",
+                    "content": "#### Sunday\n2027-04-25",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 18\nApr 27 - May 3",
+                "content": "### Week 17\nApr 26 - May 2",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-04-27",
+                    "content": "#### Monday\n2027-04-26",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-04-28",
+                    "content": "#### Tuesday\n2027-04-27",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-04-29",
+                    "content": "#### Wednesday\n2027-04-28",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-04-30",
+                    "content": "#### Thursday\n2027-04-29",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-05-01",
+                    "content": "#### Friday\n2027-04-30",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-05-02",
+                    "content": "#### Saturday\n2027-05-01",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-05-03",
+                    "content": "#### Sunday\n2027-05-02",
                     "children": []
                   }
                 ]
@@ -628,133 +595,133 @@
             "content": "## May",
             "children": [
               {
-                "content": "### Week 19\nMay 4 - May 10",
+                "content": "### Week 18\nMay 3 - May 9",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-05-04",
+                    "content": "#### Monday\n2027-05-03",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-05-05",
+                    "content": "#### Tuesday\n2027-05-04",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-05-06",
+                    "content": "#### Wednesday\n2027-05-05",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-05-07",
+                    "content": "#### Thursday\n2027-05-06",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-05-08",
+                    "content": "#### Friday\n2027-05-07",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-05-09",
+                    "content": "#### Saturday\n2027-05-08",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-05-10",
+                    "content": "#### Sunday\n2027-05-09",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 20\nMay 11 - May 17",
+                "content": "### Week 19\nMay 10 - May 16",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-05-11",
+                    "content": "#### Monday\n2027-05-10",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-05-12",
+                    "content": "#### Tuesday\n2027-05-11",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-05-13",
+                    "content": "#### Wednesday\n2027-05-12",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-05-14",
+                    "content": "#### Thursday\n2027-05-13",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-05-15",
+                    "content": "#### Friday\n2027-05-14",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-05-16",
+                    "content": "#### Saturday\n2027-05-15",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-05-17",
+                    "content": "#### Sunday\n2027-05-16",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 21\nMay 18 - May 24",
+                "content": "### Week 20\nMay 17 - May 23",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-05-18",
+                    "content": "#### Monday\n2027-05-17",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-05-19",
+                    "content": "#### Tuesday\n2027-05-18",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-05-20",
+                    "content": "#### Wednesday\n2027-05-19",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-05-21",
+                    "content": "#### Thursday\n2027-05-20",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-05-22",
+                    "content": "#### Friday\n2027-05-21",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-05-23",
+                    "content": "#### Saturday\n2027-05-22",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-05-24",
+                    "content": "#### Sunday\n2027-05-23",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 22\nMay 25 - May 31",
+                "content": "### Week 21\nMay 24 - May 30",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-05-25",
+                    "content": "#### Monday\n2027-05-24",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-05-26",
+                    "content": "#### Tuesday\n2027-05-25",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-05-27",
+                    "content": "#### Wednesday\n2027-05-26",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-05-28",
+                    "content": "#### Thursday\n2027-05-27",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-05-29",
+                    "content": "#### Friday\n2027-05-28",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-05-30",
+                    "content": "#### Saturday\n2027-05-29",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-05-31",
+                    "content": "#### Sunday\n2027-05-30",
                     "children": []
                   }
                 ]
@@ -765,133 +732,133 @@
             "content": "## June",
             "children": [
               {
-                "content": "### Week 23\nJun 1 - Jun 7",
+                "content": "### Week 22\nMay 31 - Jun 6",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-06-01",
+                    "content": "#### Monday\n2027-05-31",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-06-02",
+                    "content": "#### Tuesday\n2027-06-01",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-06-03",
+                    "content": "#### Wednesday\n2027-06-02",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-06-04",
+                    "content": "#### Thursday\n2027-06-03",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-06-05",
+                    "content": "#### Friday\n2027-06-04",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-06-06",
+                    "content": "#### Saturday\n2027-06-05",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-06-07",
+                    "content": "#### Sunday\n2027-06-06",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 24\nJun 8 - Jun 14",
+                "content": "### Week 23\nJun 7 - Jun 13",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-06-08",
+                    "content": "#### Monday\n2027-06-07",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-06-09",
+                    "content": "#### Tuesday\n2027-06-08",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-06-10",
+                    "content": "#### Wednesday\n2027-06-09",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-06-11",
+                    "content": "#### Thursday\n2027-06-10",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-06-12",
+                    "content": "#### Friday\n2027-06-11",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-06-13",
+                    "content": "#### Saturday\n2027-06-12",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-06-14",
+                    "content": "#### Sunday\n2027-06-13",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 25\nJun 15 - Jun 21",
+                "content": "### Week 24\nJun 14 - Jun 20",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-06-15",
+                    "content": "#### Monday\n2027-06-14",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-06-16",
+                    "content": "#### Tuesday\n2027-06-15",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-06-17",
+                    "content": "#### Wednesday\n2027-06-16",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-06-18",
+                    "content": "#### Thursday\n2027-06-17",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-06-19",
+                    "content": "#### Friday\n2027-06-18",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-06-20",
+                    "content": "#### Saturday\n2027-06-19",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-06-21",
+                    "content": "#### Sunday\n2027-06-20",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 26\nJun 22 - Jun 28",
+                "content": "### Week 25\nJun 21 - Jun 27",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-06-22",
+                    "content": "#### Monday\n2027-06-21",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-06-23",
+                    "content": "#### Tuesday\n2027-06-22",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-06-24",
+                    "content": "#### Wednesday\n2027-06-23",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-06-25",
+                    "content": "#### Thursday\n2027-06-24",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-06-26",
+                    "content": "#### Friday\n2027-06-25",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-06-27",
+                    "content": "#### Saturday\n2027-06-26",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-06-28",
+                    "content": "#### Sunday\n2027-06-27",
                     "children": []
                   }
                 ]
@@ -901,172 +868,172 @@
         ]
       },
       {
-        "content": "# Q3, 2026",
+        "content": "# Q3, 2027",
         "children": [
           {
             "content": "## July",
             "children": [
               {
-                "content": "### Week 27\nJun 29 - Jul 5",
+                "content": "### Week 26\nJun 28 - Jul 4",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-06-29",
+                    "content": "#### Monday\n2027-06-28",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-06-30",
+                    "content": "#### Tuesday\n2027-06-29",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-07-01",
+                    "content": "#### Wednesday\n2027-06-30",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-07-02",
+                    "content": "#### Thursday\n2027-07-01",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-07-03",
+                    "content": "#### Friday\n2027-07-02",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-07-04",
+                    "content": "#### Saturday\n2027-07-03",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-07-05",
+                    "content": "#### Sunday\n2027-07-04",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 28\nJul 6 - Jul 12",
+                "content": "### Week 27\nJul 5 - Jul 11",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-07-06",
+                    "content": "#### Monday\n2027-07-05",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-07-07",
+                    "content": "#### Tuesday\n2027-07-06",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-07-08",
+                    "content": "#### Wednesday\n2027-07-07",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-07-09",
+                    "content": "#### Thursday\n2027-07-08",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-07-10",
+                    "content": "#### Friday\n2027-07-09",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-07-11",
+                    "content": "#### Saturday\n2027-07-10",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-07-12",
+                    "content": "#### Sunday\n2027-07-11",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 29\nJul 13 - Jul 19",
+                "content": "### Week 28\nJul 12 - Jul 18",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-07-13",
+                    "content": "#### Monday\n2027-07-12",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-07-14",
+                    "content": "#### Tuesday\n2027-07-13",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-07-15",
+                    "content": "#### Wednesday\n2027-07-14",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-07-16",
+                    "content": "#### Thursday\n2027-07-15",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-07-17",
+                    "content": "#### Friday\n2027-07-16",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-07-18",
+                    "content": "#### Saturday\n2027-07-17",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-07-19",
+                    "content": "#### Sunday\n2027-07-18",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 30\nJul 20 - Jul 26",
+                "content": "### Week 29\nJul 19 - Jul 25",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-07-20",
+                    "content": "#### Monday\n2027-07-19",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-07-21",
+                    "content": "#### Tuesday\n2027-07-20",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-07-22",
+                    "content": "#### Wednesday\n2027-07-21",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-07-23",
+                    "content": "#### Thursday\n2027-07-22",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-07-24",
+                    "content": "#### Friday\n2027-07-23",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-07-25",
+                    "content": "#### Saturday\n2027-07-24",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-07-26",
+                    "content": "#### Sunday\n2027-07-25",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 31\nJul 27 - Aug 2",
+                "content": "### Week 30\nJul 26 - Aug 1",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-07-27",
+                    "content": "#### Monday\n2027-07-26",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-07-28",
+                    "content": "#### Tuesday\n2027-07-27",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-07-29",
+                    "content": "#### Wednesday\n2027-07-28",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-07-30",
+                    "content": "#### Thursday\n2027-07-29",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-07-31",
+                    "content": "#### Friday\n2027-07-30",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-08-01",
+                    "content": "#### Saturday\n2027-07-31",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-08-02",
+                    "content": "#### Sunday\n2027-08-01",
                     "children": []
                   }
                 ]
@@ -1077,133 +1044,133 @@
             "content": "## August",
             "children": [
               {
-                "content": "### Week 32\nAug 3 - Aug 9",
+                "content": "### Week 31\nAug 2 - Aug 8",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-08-03",
+                    "content": "#### Monday\n2027-08-02",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-08-04",
+                    "content": "#### Tuesday\n2027-08-03",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-08-05",
+                    "content": "#### Wednesday\n2027-08-04",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-08-06",
+                    "content": "#### Thursday\n2027-08-05",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-08-07",
+                    "content": "#### Friday\n2027-08-06",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-08-08",
+                    "content": "#### Saturday\n2027-08-07",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-08-09",
+                    "content": "#### Sunday\n2027-08-08",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 33\nAug 10 - Aug 16",
+                "content": "### Week 32\nAug 9 - Aug 15",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-08-10",
+                    "content": "#### Monday\n2027-08-09",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-08-11",
+                    "content": "#### Tuesday\n2027-08-10",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-08-12",
+                    "content": "#### Wednesday\n2027-08-11",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-08-13",
+                    "content": "#### Thursday\n2027-08-12",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-08-14",
+                    "content": "#### Friday\n2027-08-13",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-08-15",
+                    "content": "#### Saturday\n2027-08-14",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-08-16",
+                    "content": "#### Sunday\n2027-08-15",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 34\nAug 17 - Aug 23",
+                "content": "### Week 33\nAug 16 - Aug 22",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-08-17",
+                    "content": "#### Monday\n2027-08-16",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-08-18",
+                    "content": "#### Tuesday\n2027-08-17",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-08-19",
+                    "content": "#### Wednesday\n2027-08-18",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-08-20",
+                    "content": "#### Thursday\n2027-08-19",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-08-21",
+                    "content": "#### Friday\n2027-08-20",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-08-22",
+                    "content": "#### Saturday\n2027-08-21",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-08-23",
+                    "content": "#### Sunday\n2027-08-22",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 35\nAug 24 - Aug 30",
+                "content": "### Week 34\nAug 23 - Aug 29",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-08-24",
+                    "content": "#### Monday\n2027-08-23",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-08-25",
+                    "content": "#### Tuesday\n2027-08-24",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-08-26",
+                    "content": "#### Wednesday\n2027-08-25",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-08-27",
+                    "content": "#### Thursday\n2027-08-26",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-08-28",
+                    "content": "#### Friday\n2027-08-27",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-08-29",
+                    "content": "#### Saturday\n2027-08-28",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-08-30",
+                    "content": "#### Sunday\n2027-08-29",
                     "children": []
                   }
                 ]
@@ -1214,133 +1181,166 @@
             "content": "## September",
             "children": [
               {
-                "content": "### Week 36\nAug 31 - Sep 6",
+                "content": "### Week 35\nAug 30 - Sep 5",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-08-31",
+                    "content": "#### Monday\n2027-08-30",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-09-01",
+                    "content": "#### Tuesday\n2027-08-31",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-09-02",
+                    "content": "#### Wednesday\n2027-09-01",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-09-03",
+                    "content": "#### Thursday\n2027-09-02",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-09-04",
+                    "content": "#### Friday\n2027-09-03",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-09-05",
+                    "content": "#### Saturday\n2027-09-04",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-09-06",
+                    "content": "#### Sunday\n2027-09-05",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 37\nSep 7 - Sep 13",
+                "content": "### Week 36\nSep 6 - Sep 12",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-09-07",
+                    "content": "#### Monday\n2027-09-06",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-09-08",
+                    "content": "#### Tuesday\n2027-09-07",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-09-09",
+                    "content": "#### Wednesday\n2027-09-08",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-09-10",
+                    "content": "#### Thursday\n2027-09-09",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-09-11",
+                    "content": "#### Friday\n2027-09-10",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-09-12",
+                    "content": "#### Saturday\n2027-09-11",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-09-13",
+                    "content": "#### Sunday\n2027-09-12",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 38\nSep 14 - Sep 20",
+                "content": "### Week 37\nSep 13 - Sep 19",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-09-14",
+                    "content": "#### Monday\n2027-09-13",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-09-15",
+                    "content": "#### Tuesday\n2027-09-14",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-09-16",
+                    "content": "#### Wednesday\n2027-09-15",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-09-17",
+                    "content": "#### Thursday\n2027-09-16",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-09-18",
+                    "content": "#### Friday\n2027-09-17",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-09-19",
+                    "content": "#### Saturday\n2027-09-18",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-09-20",
+                    "content": "#### Sunday\n2027-09-19",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 39\nSep 21 - Sep 27",
+                "content": "### Week 38\nSep 20 - Sep 26",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-09-21",
+                    "content": "#### Monday\n2027-09-20",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-09-22",
+                    "content": "#### Tuesday\n2027-09-21",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-09-23",
+                    "content": "#### Wednesday\n2027-09-22",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-09-24",
+                    "content": "#### Thursday\n2027-09-23",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-09-25",
+                    "content": "#### Friday\n2027-09-24",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-09-26",
+                    "content": "#### Saturday\n2027-09-25",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-09-27",
+                    "content": "#### Sunday\n2027-09-26",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "content": "### Week 39\nSep 27 - Oct 3",
+                "children": [
+                  {
+                    "content": "#### Monday\n2027-09-27",
+                    "children": []
+                  },
+                  {
+                    "content": "#### Tuesday\n2027-09-28",
+                    "children": []
+                  },
+                  {
+                    "content": "#### Wednesday\n2027-09-29",
+                    "children": []
+                  },
+                  {
+                    "content": "#### Thursday\n2027-09-30",
+                    "children": []
+                  },
+                  {
+                    "content": "#### Friday\n2027-10-01",
+                    "children": []
+                  },
+                  {
+                    "content": "#### Saturday\n2027-10-02",
+                    "children": []
+                  },
+                  {
+                    "content": "#### Sunday\n2027-10-03",
                     "children": []
                   }
                 ]
@@ -1350,172 +1350,139 @@
         ]
       },
       {
-        "content": "# Q4, 2026",
+        "content": "# Q4, 2027",
         "children": [
           {
             "content": "## October",
             "children": [
               {
-                "content": "### Week 40\nSep 28 - Oct 4",
+                "content": "### Week 40\nOct 4 - Oct 10",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-09-28",
+                    "content": "#### Monday\n2027-10-04",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-09-29",
+                    "content": "#### Tuesday\n2027-10-05",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-09-30",
+                    "content": "#### Wednesday\n2027-10-06",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-10-01",
+                    "content": "#### Thursday\n2027-10-07",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-10-02",
+                    "content": "#### Friday\n2027-10-08",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-10-03",
+                    "content": "#### Saturday\n2027-10-09",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-10-04",
+                    "content": "#### Sunday\n2027-10-10",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 41\nOct 5 - Oct 11",
+                "content": "### Week 41\nOct 11 - Oct 17",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-10-05",
+                    "content": "#### Monday\n2027-10-11",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-10-06",
+                    "content": "#### Tuesday\n2027-10-12",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-10-07",
+                    "content": "#### Wednesday\n2027-10-13",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-10-08",
+                    "content": "#### Thursday\n2027-10-14",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-10-09",
+                    "content": "#### Friday\n2027-10-15",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-10-10",
+                    "content": "#### Saturday\n2027-10-16",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-10-11",
+                    "content": "#### Sunday\n2027-10-17",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 42\nOct 12 - Oct 18",
+                "content": "### Week 42\nOct 18 - Oct 24",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-10-12",
+                    "content": "#### Monday\n2027-10-18",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-10-13",
+                    "content": "#### Tuesday\n2027-10-19",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-10-14",
+                    "content": "#### Wednesday\n2027-10-20",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-10-15",
+                    "content": "#### Thursday\n2027-10-21",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-10-16",
+                    "content": "#### Friday\n2027-10-22",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-10-17",
+                    "content": "#### Saturday\n2027-10-23",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-10-18",
+                    "content": "#### Sunday\n2027-10-24",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 43\nOct 19 - Oct 25",
+                "content": "### Week 43\nOct 25 - Oct 31",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-10-19",
+                    "content": "#### Monday\n2027-10-25",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-10-20",
+                    "content": "#### Tuesday\n2027-10-26",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-10-21",
+                    "content": "#### Wednesday\n2027-10-27",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-10-22",
+                    "content": "#### Thursday\n2027-10-28",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-10-23",
+                    "content": "#### Friday\n2027-10-29",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-10-24",
+                    "content": "#### Saturday\n2027-10-30",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-10-25",
-                    "children": []
-                  }
-                ]
-              },
-              {
-                "content": "### Week 44\nOct 26 - Nov 1",
-                "children": [
-                  {
-                    "content": "#### Monday\n2026-10-26",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Tuesday\n2026-10-27",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Wednesday\n2026-10-28",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Thursday\n2026-10-29",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Friday\n2026-10-30",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Saturday\n2026-10-31",
-                    "children": []
-                  },
-                  {
-                    "content": "#### Sunday\n2026-11-01",
+                    "content": "#### Sunday\n2027-10-31",
                     "children": []
                   }
                 ]
@@ -1526,133 +1493,133 @@
             "content": "## November",
             "children": [
               {
-                "content": "### Week 45\nNov 2 - Nov 8",
+                "content": "### Week 44\nNov 1 - Nov 7",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-11-02",
+                    "content": "#### Monday\n2027-11-01",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-11-03",
+                    "content": "#### Tuesday\n2027-11-02",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-11-04",
+                    "content": "#### Wednesday\n2027-11-03",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-11-05",
+                    "content": "#### Thursday\n2027-11-04",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-11-06",
+                    "content": "#### Friday\n2027-11-05",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-11-07",
+                    "content": "#### Saturday\n2027-11-06",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-11-08",
+                    "content": "#### Sunday\n2027-11-07",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 46\nNov 9 - Nov 15",
+                "content": "### Week 45\nNov 8 - Nov 14",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-11-09",
+                    "content": "#### Monday\n2027-11-08",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-11-10",
+                    "content": "#### Tuesday\n2027-11-09",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-11-11",
+                    "content": "#### Wednesday\n2027-11-10",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-11-12",
+                    "content": "#### Thursday\n2027-11-11",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-11-13",
+                    "content": "#### Friday\n2027-11-12",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-11-14",
+                    "content": "#### Saturday\n2027-11-13",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-11-15",
+                    "content": "#### Sunday\n2027-11-14",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 47\nNov 16 - Nov 22",
+                "content": "### Week 46\nNov 15 - Nov 21",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-11-16",
+                    "content": "#### Monday\n2027-11-15",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-11-17",
+                    "content": "#### Tuesday\n2027-11-16",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-11-18",
+                    "content": "#### Wednesday\n2027-11-17",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-11-19",
+                    "content": "#### Thursday\n2027-11-18",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-11-20",
+                    "content": "#### Friday\n2027-11-19",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-11-21",
+                    "content": "#### Saturday\n2027-11-20",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-11-22",
+                    "content": "#### Sunday\n2027-11-21",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 48\nNov 23 - Nov 29",
+                "content": "### Week 47\nNov 22 - Nov 28",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-11-23",
+                    "content": "#### Monday\n2027-11-22",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-11-24",
+                    "content": "#### Tuesday\n2027-11-23",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-11-25",
+                    "content": "#### Wednesday\n2027-11-24",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-11-26",
+                    "content": "#### Thursday\n2027-11-25",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-11-27",
+                    "content": "#### Friday\n2027-11-26",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-11-28",
+                    "content": "#### Saturday\n2027-11-27",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-11-29",
+                    "content": "#### Sunday\n2027-11-28",
                     "children": []
                   }
                 ]
@@ -1663,166 +1630,166 @@
             "content": "## December",
             "children": [
               {
-                "content": "### Week 49\nNov 30 - Dec 6",
+                "content": "### Week 48\nNov 29 - Dec 5",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-11-30",
+                    "content": "#### Monday\n2027-11-29",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-12-01",
+                    "content": "#### Tuesday\n2027-11-30",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-12-02",
+                    "content": "#### Wednesday\n2027-12-01",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-12-03",
+                    "content": "#### Thursday\n2027-12-02",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-12-04",
+                    "content": "#### Friday\n2027-12-03",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-12-05",
+                    "content": "#### Saturday\n2027-12-04",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-12-06",
+                    "content": "#### Sunday\n2027-12-05",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 50\nDec 7 - Dec 13",
+                "content": "### Week 49\nDec 6 - Dec 12",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-12-07",
+                    "content": "#### Monday\n2027-12-06",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-12-08",
+                    "content": "#### Tuesday\n2027-12-07",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-12-09",
+                    "content": "#### Wednesday\n2027-12-08",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-12-10",
+                    "content": "#### Thursday\n2027-12-09",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-12-11",
+                    "content": "#### Friday\n2027-12-10",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-12-12",
+                    "content": "#### Saturday\n2027-12-11",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-12-13",
+                    "content": "#### Sunday\n2027-12-12",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 51\nDec 14 - Dec 20",
+                "content": "### Week 50\nDec 13 - Dec 19",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-12-14",
+                    "content": "#### Monday\n2027-12-13",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-12-15",
+                    "content": "#### Tuesday\n2027-12-14",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-12-16",
+                    "content": "#### Wednesday\n2027-12-15",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-12-17",
+                    "content": "#### Thursday\n2027-12-16",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-12-18",
+                    "content": "#### Friday\n2027-12-17",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-12-19",
+                    "content": "#### Saturday\n2027-12-18",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-12-20",
+                    "content": "#### Sunday\n2027-12-19",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 52\nDec 21 - Dec 27",
+                "content": "### Week 51\nDec 20 - Dec 26",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-12-21",
+                    "content": "#### Monday\n2027-12-20",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-12-22",
+                    "content": "#### Tuesday\n2027-12-21",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-12-23",
+                    "content": "#### Wednesday\n2027-12-22",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-12-24",
+                    "content": "#### Thursday\n2027-12-23",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2026-12-25",
+                    "content": "#### Friday\n2027-12-24",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2026-12-26",
+                    "content": "#### Saturday\n2027-12-25",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2026-12-27",
+                    "content": "#### Sunday\n2027-12-26",
                     "children": []
                   }
                 ]
               },
               {
-                "content": "### Week 53\nDec 28 - Jan 3",
+                "content": "### Week 52\nDec 27 - Jan 2",
                 "children": [
                   {
-                    "content": "#### Monday\n2026-12-28",
+                    "content": "#### Monday\n2027-12-27",
                     "children": []
                   },
                   {
-                    "content": "#### Tuesday\n2026-12-29",
+                    "content": "#### Tuesday\n2027-12-28",
                     "children": []
                   },
                   {
-                    "content": "#### Wednesday\n2026-12-30",
+                    "content": "#### Wednesday\n2027-12-29",
                     "children": []
                   },
                   {
-                    "content": "#### Thursday\n2026-12-31",
+                    "content": "#### Thursday\n2027-12-30",
                     "children": []
                   },
                   {
-                    "content": "#### Friday\n2027-01-01",
+                    "content": "#### Friday\n2027-12-31",
                     "children": []
                   },
                   {
-                    "content": "#### Saturday\n2027-01-02",
+                    "content": "#### Saturday\n2028-01-01",
                     "children": []
                   },
                   {
-                    "content": "#### Sunday\n2027-01-03",
+                    "content": "#### Sunday\n2028-01-02",
                     "children": []
                   }
                 ]
