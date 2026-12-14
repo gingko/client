@@ -341,6 +341,9 @@ function initWebSocket () {
             data: hd.d.map(d => ({ ...d, synced: true }))
           }))
           await dexie.tree_snapshots.bulkPut(snapshotData)
+          if (tr === TREE_ID && pendingSnapshotIds.size > 0) {
+            await loadHistorySnapshots(tr, [...pendingSnapshotIds])
+          }
           break
         }
 
@@ -954,6 +957,10 @@ const fromElm = (msg, elmData) => {
       }, timeout)
     },
 
+    LoadHistorySnapshots: async () => {
+      await loadHistorySnapshots(TREE_ID, elmData);
+    },
+
     SaveUserSetting: () => {
       let key = elmData[0];
       let value = elmData[1];
@@ -1135,20 +1142,45 @@ async function loadCardBasedDocument (treeId) {
     }
   });
 
-  // Setup Dexie liveQuery for local history data, after initial pull.
-  historyDataSubscription = Dexie.liveQuery(() => dexie.tree_snapshots.where("treeId").equals(treeId).toArray()).subscribe((history) => {
-    if (history.length > 0) {
-      const historyWithTs = history.map(h => ({
-        ...h,
-        ts: Number(h.snapshot.split(':')[0]),
-        data: h.data !== null ? h.data.map(d => ({ ...d, deleted: 0 })) : h.data
-      }));
-      toElm(historyWithTs, "appMsgs", "HistoryDataReceived");
+  // Setup Dexie liveQuery for the list of history versions, after initial pull.
+  // Only the snapshot ids ("<ts>:<treeId>") are read and sent: every save adds
+  // a snapshot, so loading each one's full card data here would make every save
+  // slower as history grows. Elm asks for one version's data when it is viewed
+  // (LoadHistorySnapshots).
+  pendingSnapshotIds.clear();
+  historyDataSubscription = Dexie.liveQuery(() => dexie.tree_snapshots.where("treeId").equals(treeId).primaryKeys()).subscribe((snapshotIds) => {
+    if (snapshotIds.length > 0) {
+      const historyMeta = snapshotIds.map(id => ({ snapshot: id, treeId, ts: snapshotTs(id), data: null }));
+      toElm(historyMeta, "appMsgs", "HistoryDataReceived");
     }
   });
 
   // Pull data from remote
   pull(treeId, chk);
+}
+
+function snapshotTs(snapshotId) {
+  return Number(snapshotId.split(':')[0]);
+}
+
+// Snapshot ids Elm asked for whose data wasn't in IndexedDB yet (server
+// snapshots arrive with data only after 'pullHistory').
+const pendingSnapshotIds = new Set();
+
+async function loadHistorySnapshots(treeId, snapshotIds) {
+  const snapshots = await dexie.tree_snapshots.bulkGet(snapshotIds);
+  const loaded = [];
+  snapshots.forEach((s, i) => {
+    if (s && s.treeId === treeId && s.data !== null) {
+      pendingSnapshotIds.delete(snapshotIds[i]);
+      loaded.push({ ...s, ts: snapshotTs(s.snapshot), data: s.data.map(d => ({ ...d, deleted: 0 })) });
+    } else {
+      pendingSnapshotIds.add(snapshotIds[i]);
+    }
+  });
+  if (loaded.length > 0 && treeId === TREE_ID) {
+    toElm(loaded, "appMsgs", "HistoryDataReceived");
+  }
 }
 
 function getChk(treeId, cards) {

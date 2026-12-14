@@ -1,4 +1,4 @@
-module Doc.History exposing (History, checkoutVersion, getCurrentVersionId, init, revert, update, view)
+module Doc.History exposing (History, checkoutVersion, currentVersionTree, getCurrentVersionId, init, revert, update, view)
 
 import Ant.Icons.Svg as AntIcons
 import Doc.Data as Data
@@ -60,14 +60,28 @@ update data model =
             Empty
 
 
-checkoutVersion : String -> History -> Maybe ( History, Tree )
+{-| Moves the focus to the version with this id, whether or not its tree has
+been loaded yet. The tree comes back only if it is already loaded; otherwise
+the caller has to request it, and pick it up with `currentVersionTree` once it
+arrives.
+-}
+checkoutVersion : String -> History -> Maybe ( History, Maybe Tree )
 checkoutVersion id history =
     case history of
         History origTree zipper ->
             zipper
                 |> Zipper.findFirst (\v -> v.id == id)
-                |> Maybe.map (\z -> ( History origTree z, Zipper.current z |> .tree ))
-                |> Maybe.andThen (\( h, tree ) -> tree |> RemoteData.toMaybe |> Maybe.map (\t -> ( h, t )))
+                |> Maybe.map (\z -> ( History origTree z, Zipper.current z |> .tree |> RemoteData.toMaybe ))
+
+        Empty ->
+            Nothing
+
+
+currentVersionTree : History -> Maybe Tree
+currentVersionTree history =
+    case history of
+        History _ zipper ->
+            Zipper.current zipper |> .tree |> RemoteData.toMaybe
 
         Empty ->
             Nothing

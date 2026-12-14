@@ -65,6 +65,7 @@ type Msg
       -- === UI ===
     | UpdateCommits ( Enc.Value, Maybe String )
     | HistorySlider Bool Int
+    | LoadHistorySnapshots (List String)
     | SetSidebarState Bool
     | SaveThemeSetting Theme
     | RequestFullscreen
@@ -253,6 +254,9 @@ send info =
 
         HistorySlider firstOpen delta ->
             dataToSend "HistorySlider" (tupleToValue identity ( bool firstOpen, int delta ))
+
+        LoadHistorySnapshots snapshotIds ->
+            dataToSend "LoadHistorySnapshots" (list string snapshotIds)
 
         SetSidebarState isOpen ->
             dataToSend "SetSidebarState" (bool isOpen)

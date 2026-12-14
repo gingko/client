@@ -1169,22 +1169,15 @@ update msg model =
                             History.checkoutVersion versionId history
                     in
                     case version_ of
-                        Just ( newHistory, newTree ) ->
-                            let
-                                ( newDocModel, newDocCmd ) =
-                                    Page.Doc.setTree newTree docState.docModel
-                                        |> (\( m, _, _ ) -> m)
-                                        |> Page.Doc.maybeActivate
-                            in
-                            ( { model
-                                | headerMenu = HistoryView newHistory
-                                , documentState =
-                                    Doc
-                                        { docState
-                                            | docModel = newDocModel
-                                        }
-                              }
-                            , Cmd.map GotDocMsg newDocCmd
+                        Just ( newHistory, Just newTree ) ->
+                            { model | headerMenu = HistoryView newHistory }
+                                |> showHistoryTree newTree
+
+                        Just ( newHistory, Nothing ) ->
+                            -- Snapshot data is loaded on demand: historyReceived
+                            -- shows this version once its data arrives.
+                            ( { model | headerMenu = HistoryView newHistory }
+                            , send <| LoadHistorySnapshots [ versionId ]
                             )
 
                         Nothing ->
@@ -1842,28 +1835,56 @@ historyReceived dataIn model =
             let
                 newData =
                     Data.historyReceived dataIn docState.data
+
+                newModel =
+                    { model
+                        | documentState =
+                            Doc
+                                { docState
+                                    | data = newData
+                                }
+                    }
             in
-            ( { model
-                | documentState =
-                    Doc
-                        { docState
-                            | data = newData
-                        }
-                , headerMenu =
-                    case model.headerMenu of
-                        HistoryView currentHistory ->
-                            HistoryView (History.update newData currentHistory)
+            case model.headerMenu of
+                HistoryView currentHistory ->
+                    let
+                        newHistory =
+                            History.update newData currentHistory
+                    in
+                    case ( History.currentVersionTree currentHistory, History.currentVersionTree newHistory ) of
+                        ( Nothing, Just newTree ) ->
+                            -- The version being viewed has just been loaded.
+                            { newModel | headerMenu = HistoryView newHistory }
+                                |> showHistoryTree newTree
 
                         _ ->
-                            model.headerMenu
-              }
-            , Cmd.none
-            )
+                            ( { newModel | headerMenu = HistoryView newHistory }, Cmd.none )
+
+                _ ->
+                    ( newModel, Cmd.none )
 
         Empty _ _ ->
             ( model, Cmd.none )
 
         DocNotFound _ _ ->
+            ( model, Cmd.none )
+
+
+showHistoryTree : Tree -> Model -> ( Model, Cmd Msg )
+showHistoryTree tree model =
+    case model.documentState of
+        Doc docState ->
+            let
+                ( newDocModel, newDocCmd ) =
+                    Page.Doc.setTree tree docState.docModel
+                        |> (\( m, _, _ ) -> m)
+                        |> Page.Doc.maybeActivate
+            in
+            ( { model | documentState = Doc { docState | docModel = newDocModel } }
+            , Cmd.map GotDocMsg newDocCmd
+            )
+
+        _ ->
             ( model, Cmd.none )
 
 
